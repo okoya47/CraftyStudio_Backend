@@ -1,0 +1,50 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Logs
+*.log
+
+# Configuration
+appsettings.Development.json
+appsettings.Local.json
+
+# Publish profiles
+*.pubxml
+*.publishproj
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Generated files
+Generated_Code/
+
+# Node.js (if using frontend assets)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Others
+*.db
+*.sqlite

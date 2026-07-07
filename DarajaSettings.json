@@ -1,0 +1,9 @@
+﻿{
+    "DarajaSettings": {
+        "Shortcode": 174379,
+        "ConsumerKey": "AZkUGOnYABRR4XSD8LptklJC4D2SYNqWoRYkD7C82NFwV8Bd",
+        "ConsumerSecret": "B1tIS8MPdkDHImumo3juV4xSeGLcl3IQYBIARiA49oryohzl9eGcldksJx4tVGj3",
+        "Passkey": "bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919",
+        "BaseUrl": "https://sandbox.safaricom.co.ke"
+    }
+}
